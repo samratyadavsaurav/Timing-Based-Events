@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+section {
+  max-width: 300px;
+  border: 2px solid black;
+  background-color: #21232e;
+  padding-bottom: 150px;
+}
+
+#countDown {
+  font-size: 9.6rem;
+  color: white;
+  text-align: center;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 20px;
+}
+
+button {
+  padding: 10px 30px;
+  border-radius: 20px;
+}
+.resetValue {
+  text-align: center;
+  color: white;
+  font-size: 20px;
+}
